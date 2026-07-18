@@ -1,0 +1,2 @@
+:HL["/demo_anken4/_next/static/chunks/0jf7yd8ip5oi4.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"GwlMiXOE4EVYBycYcj77F"}
